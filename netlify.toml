@@ -1,0 +1,15 @@
+[build]
+  command = "npm run build"
+  publish = "out"
+  environment = { NEXT_TELEMETRY_DISABLED = "1" }
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[dev]
+  command = "npm run dev"
+  port = 3000
+  targetPort = 3000
+  framework = "#custom"
